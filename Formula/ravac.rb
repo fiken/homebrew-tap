@@ -1,25 +1,25 @@
 class Ravac < Formula
   desc "A fast compiler for the Java programming language, written in Rust"
   homepage "https://github.com/fiken/ravac"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/fiken/ravac/releases/download/v0.1.2/ravac-aarch64-apple-darwin.tar.xz"
-      sha256 "6fcbfeda8658d285a5f03dbe9df1d38803783fcbf6a6be14d974106cdbc19874"
+      url "https://github.com/fiken/ravac/releases/download/v0.1.3/ravac-aarch64-apple-darwin.tar.xz"
+      sha256 "925f009a8c97f75a9a722e89b2b8c80abcfbd2843fcc1de8b6235d21ba5411bc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/fiken/ravac/releases/download/v0.1.2/ravac-x86_64-apple-darwin.tar.xz"
-      sha256 "fa9e3e4206cb76be2668ff3110292e081fc4b4d8561e192054c73ec85be272b3"
+      url "https://github.com/fiken/ravac/releases/download/v0.1.3/ravac-x86_64-apple-darwin.tar.xz"
+      sha256 "26d11b5606dfa266c15942b8e06f1910e3c592ffe0345594d033be181f361ddb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/fiken/ravac/releases/download/v0.1.2/ravac-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "71cfe43b6a18f3508ede1bdb3c5e5c1600c4a84db33bbbc62907bd421ade9812"
+      url "https://github.com/fiken/ravac/releases/download/v0.1.3/ravac-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "aaca903f2ea58c53167cbd5e6b4c7068e1b7eea0f0c6d8bac9ed3e1129d0845f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/fiken/ravac/releases/download/v0.1.2/ravac-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1b1d6458122f327046e1f10aa4c3f3fc96d89fad9e1b196427d696ba53b7ef96"
+      url "https://github.com/fiken/ravac/releases/download/v0.1.3/ravac-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3006f7da5944ae81094f77e74b3f0f3e460386d0e2777745dd3640a56d0c28a6"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
